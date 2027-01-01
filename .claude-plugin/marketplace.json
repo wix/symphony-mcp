@@ -1,0 +1,15 @@
+{
+  "name": "symphony-mcp",
+  "owner": {
+    "name": "Wix"
+  },
+  "description": "Symphony as a Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "symphony",
+      "source": "./",
+      "description": "A team of AI agents that helps you run your business: see what needs you, check your numbers and your day, and hand over work.",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "symphony": {
+      "url": "https://symphony.wix.com/agent/mcp?ref=cursor-plugin"
+    }
+  }
+}

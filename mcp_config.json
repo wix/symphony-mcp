@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "symphony": {
+      "serverUrl": "https://symphony.wix.com/agent/mcp?ref=antigravity"
+    }
+  }
+}

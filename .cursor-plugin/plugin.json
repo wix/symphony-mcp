@@ -1,0 +1,29 @@
+{
+  "name": "symphony",
+  "version": "1.0.0",
+  "description": "A team of AI agents that helps you run your business: see what needs you, check your numbers and your day, and hand over work.",
+  "author": {
+    "name": "Wix",
+    "url": "https://www.wix.com"
+  },
+  "homepage": "https://symphony.wix.com",
+  "repository": "https://github.com/wix/symphony-mcp",
+  "license": "MIT",
+  "keywords": [
+    "small-business",
+    "business-assistant",
+    "ai-agents",
+    "bookings",
+    "online-store",
+    "marketing",
+    "customers",
+    "calendar",
+    "research",
+    "daily-brief",
+    "mcp",
+    "wix"
+  ],
+  "logo": "assets/logo.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

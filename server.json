@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.wix/symphony",
+  "title": "Symphony",
+  "description": "A team of AI agents that helps you run your business: what needs you, your numbers and your day.",
+  "version": "1.0.0",
+  "websiteUrl": "https://symphony.wix.com",
+  "repository": {
+    "url": "https://github.com/wix/symphony-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://symphony.wix.com/agent/mcp?ref=mcp-registry"
+    }
+  ]
+}
