@@ -1,7 +1,7 @@
 {
   "name": "symphony",
   "version": "1.0.0",
-  "description": "A team of AI agents that helps you run your business: see what needs you, check your numbers and your day, and hand over work.",
+  "description": "A team of AI agents that helps you run any business, start a new one, or get personal tasks done: see what needs you, check your numbers and your day, and hand over research, marketing and routines.",
   "mcpServers": {
     "symphony": {
       "httpUrl": "https://symphony.wix.com/agent/mcp?ref=gemini-cli",
