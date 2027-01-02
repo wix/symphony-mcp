@@ -38,5 +38,7 @@
       "type": "http",
       "url": "https://symphony.wix.com/agent/mcp"
     }
-  }
+  },
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/wix/symphony-mcp"
 }
